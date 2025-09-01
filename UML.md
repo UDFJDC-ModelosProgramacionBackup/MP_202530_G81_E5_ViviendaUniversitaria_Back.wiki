@@ -12,6 +12,10 @@
 ## Jose Ramirez  
 <img width="795" height="928" alt="image" src="https://github.com/user-attachments/assets/63320f60-8091-4054-aaa4-cca6ab4e75ba" />
 
+## Santiago Vargas
+<img width="633" height="979" alt="image" src="https://github.com/user-attachments/assets/a22ffbf0-7143-4fe3-8770-7fb8131d6dd5" />
+
+
 # UML Consolidado:
 ## 
 <img width="849" height="892" alt="image" src="https://github.com/user-attachments/assets/e2a2a7b0-c62c-4bec-a72b-cda15c6ba8d3" />
