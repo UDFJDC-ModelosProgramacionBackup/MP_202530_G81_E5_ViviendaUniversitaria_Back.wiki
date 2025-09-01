@@ -14,6 +14,6 @@
 
 # UML Consolidado:
 ## 
-<img width="1566" height="833" alt="image" src="https://github.com/user-attachments/assets/10e5aa8d-3555-4201-9e3f-99833e2785cb" />
+<img width="849" height="892" alt="image" src="https://github.com/user-attachments/assets/e2a2a7b0-c62c-4bec-a72b-cda15c6ba8d3" />
 
 
