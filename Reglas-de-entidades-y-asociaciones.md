@@ -34,6 +34,8 @@
 | | | No se puede cambiar el destinatario de una `Notificacion` después de haber sido enviada. | Santiago Vargas |
 
 
+# Reglas de Negocio - Ian Sandoval
+
 
 |          Entidad/asociación          |   Método   |                                      Regla                                     |          Responsable          |
 |:------------------------------------:|:----------:|:------------------------------------------------------------------------------:|:-----------------------------:|
