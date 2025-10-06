@@ -61,3 +61,45 @@
 | Asociación Estancia–Contrato         | Crear      | Garantizar cardinalidad: una Estancia no puede tener más de un Contrato        | Ian Nicolás Sandoval Martínez |
 | Asociación Estancia–Contrato         | Eliminar   | Si se elimina Estancia, primero anular/eliminar su Contrato                    | Ian Nicolás Sandoval Martínez |
 | Asociación UniversidadCerca–Vivienda | Crear      | Vivienda.universidadCerca debe apuntar a una UniversidadCerca existente        | Ian Nicolás Sandoval Martínez |
+
+
+
+# Reglas de Negocio - Jose Ramirez
+
+Entidad | Método | Regla | Responsable
+-- | -- | -- | --
+Reserva | Create | Las fechas fechaInicio y fechaFin   son obligatorias, y fechaFin debe ser posterior a fechaInicio. | José Ramírez
+  |   | El campo estado debe inicializarse con el valor "Pendiente". | José Ramírez
+  |   | La reserva debe asociarse a un   Estudiante existente en el   sistema. | José Ramírez
+  | Update | Solo se permite modificar el   campo estado, con valores   válidos: "Pendiente", "Confirmada", "Cancelada". | José Ramírez
+  |   | No se puede cambiar el Estudiante asociado una vez creada   la reserva. | José Ramírez
+  | Delete | Una reserva solo puede   eliminarse si su estado es "Pendiente". Las reservas confirmadas o canceladas deben conservarse para   el historial. | José Ramírez
+SitioInteres | Create | El campo nombre no puede ser nulo ni vacío. | José Ramírez
+  |   | El campo ubicacion debe contener una dirección o coordenada válida. | José Ramírez
+  |   | El campo tiempoCaminando debe ser un valor numérico positivo (en minutos). | José Ramírez
+  | Update | Solo se pueden modificar los   campos foto y tiempoCaminando. Los campos nombre y ubicacion deben mantenerse inalterados. | José Ramírez
+  | Delete | Si se elimina un SitioInteres, no debe afectar la   existencia de la Vivienda   asociada. | José Ramírez
+Reserva | Create | Las fechas fechaInicio y fechaFin   son obligatorias, y fechaFin debe ser posterior a fechaInicio. | José Ramírez
+  |   | El campo estado debe inicializarse con el valor "Pendiente". | José Ramírez
+  |   | La reserva debe asociarse a un   Estudiante existente en el   sistema. | José Ramírez
+  | Update | Solo se permite modificar el   campo estado, con valores   válidos: "Pendiente", "Confirmada", "Cancelada". | José Ramírez
+  |   | No se puede cambiar el Estudiante asociado una vez creada   la reserva. | José Ramírez
+  | Delete | Una reserva solo puede   eliminarse si su estado es "Pendiente". Las reservas confirmadas o canceladas deben conservarse para   el historial. | José Ramírez
+
+# Asociaciones
+
+
+
+Asociación | Cardinalidad | Regla | Responsable
+-- | -- | -- | --
+Estudiante → Reserva | OneToMany | Un Estudiante   puede tener varias Reservas, pero cada Reserva pertenece a un solo Estudiante. | José Ramírez
+  |   | No se puede reasignar una Reserva a otro Estudiante después de su creación. | José Ramírez
+  |   | Si un Estudiante se elimina, las Reservas asociadas deben eliminarse o marcarse como inactivas. | José Ramírez
+Vivienda → SitioInteres | ManyToMany | Una vivienda puede tener múltiples sitios de interés   cercanos, y un sitio puede estar relacionado con múltiples viviendas. | José Ramírez
+  |   | Si una Vivienda   se elimina, los SitioInteres asociados deben eliminarse o reasignarse según las reglas del   negocio. | José Ramírez
+
+
+
+</body>
+
+</html>
