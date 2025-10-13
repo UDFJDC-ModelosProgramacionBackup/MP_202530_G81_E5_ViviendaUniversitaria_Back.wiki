@@ -1,5 +1,60 @@
 # Reglas de Negocio
 
+
+## Reglas de Negocio - José Cucanchón
+
+### Entidades
+
+| Entidad | Método | Regla | Responsable |
+| :--- | :--- | :--- | :--- |
+| Vivienda | Create | Los campos `propietario`, `dirección`, `ciudad` y `barrio` no pueden estar vacíos. | José Cucanchon |
+| Vivienda | Create | Los valores de `precioMensual` y `areaMetrosCuadrados` deben ser numéricos y mayores a cero. | José Cucanchon |
+| Vivienda | Create | Los campos `numeroHabitaciones` y `numeroBaños` deben tener un valor mínimo de 1. | José Cucanchon
+| Vivienda | Create | El campo tipo debe especificar claramente el tipo de vivienda (ej: apartamento, casa, habitación). | José Cucanchon |
+| Vivienda | Create | El campo `disponible` debe inicializarse siempre en true al momento de creación. | José Cucanchon |
+| Vivienda | Update | El campo `precioMensual` puede modificarse, pero siempre debe mantenerse como un valor positivo. | José Cucanchon |
+| Vivienda | Update | El campo `disponible` debe cambiar a false cuando la vivienda tenga un `estudiante` arrendatario activo. | José Cucanchon |
+| Vivienda | Delete | Solo se permite eliminar una vivienda si su estado `disponible` es true (es decir, no está arrendada). | José Cucanchon |
+| Servicio | Create | El campo `nombre` no puede estar vacío y debe ser único en el sistema. | José Cucanchon |
+| Servicio | Create | El campo `categoria` debe especificar claramente la categoría a la que pertenece el servicio (ej: básico, adicional, seguridad). | José Cucanchon |
+| Servicio | Create | El campo `descripcion` es opcional (null permitido), pero si se incluye no puede superar los 500 caracteres. | José Cucanchon |
+| Servicio | Update | El campo `descripcion` puede modificarse libremente en cualquier momento. | José Cucanchon |
+| Servicio | Update | El campo `icono` puede cambiar, asegurando que la nueva ruta o archivo de imagen sea válida y accesible. | José Cucanchon |
+| Servicio | Delete | No se permite eliminar un Servicio si está asociado a alguna Vivienda. | José Cucanchon |
+| Comentario | Create | El campo `contenido` no puede estar vacío ni compuesto únicamente por espacios en blanco. | José Cucanchon |
+| Comentario | Create | El campo `calificacion` es obligatorio y debe encontrarse dentro de un rango válido (por ejemplo, de 1 a 5 estrellas). | José Cucanchon |
+| Comentario | Create | El campo `fechaCreacion` debe asignarse automáticamente al momento de crear el comentario (@PrePersist). | José Cucanchon |
+| Comentario | Create | La `vivienda` asociada al comentario debe existir en la base de datos y encontrarse activa. | José Cucanchon |
+| Comentario | Create | El `autor` (Estudiante) del comentario debe existir y estar activo en el sistema. | José Cucanchon |
+| Comentario | Create | Un Estudiante solo puede comentar si tuvo una Estancia completada en la Vivienda correspondiente. | José Cucanchon |
+| Comentario | Update | El campo `contenido` puede modificarse, pero únicamente por el `autor` original del comentario. | José Cucanchon |
+| Comentario | Update | El campo `calificacion` puede modificarse libremente por el autor. | José Cucanchon |
+| Comentario | Update | El campo `fechaModificacion` debe actualizarse automáticamente cada vez que el comentario sea editado. | José Cucanchon |
+| Comentario | Delete | Solo pueden eliminar el comentario: el autor original o un administrador del sistema. | José Cucanchon |
+| Comentario | Delete | La Vivienda asociada al comentario debe seguir existiendo en el sistema. | José Cucanchon |
+| Comentario | Delete | No se permite eliminar un comentario que tenga respuestas o interacciones de otros usuarios. | José Cucanchon |
+
+### Asociaciones
+
+| Asociación | Cardinalidad | Regla | Responsable |
+| :--- | :--- | :--- | :--- |
+| Vivienda → Propietario | ManyToOne | Una `Vivienda` debe estar asociada a un `Propietario` existente en el sistema. | José Cucanchon |
+| Vivienda → Servicio | ManyToMany | Una `Vivienda` puede estar asociada a múltiples `Servicios` (ej: agua, luz, internet). | José Cucanchon |
+| Vivienda → Comentario | OneToMany | Una `Vivienda` puede tener múltiples `Comentarios` realizados por estudiantes. | José Cucanchon |
+| Vivienda → Multimedia | OneToMany | Una `Vivienda` puede tener múltiples elementos de `Multimedia` (fotos). | José Cucanchon |
+| Vivienda → Reserva | OneToMany | Una `Vivienda` puede tener múltiples `Reservas` asociadas. | José Cucanchon |
+| Vivienda → Estancia | OneToMany | Una `Vivienda` puede tener múltiples `Estancias` (hospedajes activos o pasados). | José Cucanchon |
+| Vivienda → UniversidadCerca | ManyToMany | Una `Vivienda` puede estar asociada a una o varias `UniversidadesCercanas`. | José Cucanchon |
+| Vivienda → SitioInteres | ManyToMany | Una `Vivienda` puede estar asociada a múltiples `SitiosDeInterés` (supermercados, transporte, etc.). | José Cucanchon |
+| Servicio → Vivienda | ManyToMany | Es la relación inversa de Vivienda → Servicio. | José Cucanchon |
+| Servicio → Vivienda | ManyToMany | Al crear un `Servicio`, la lista de `Viviendas` asociadas debe inicializarse vacía. | José Cucanchon |
+| Servicio → Vivienda | ManyToMany | No se puede crear un `Servicio` directamente asociado a una o más Viviendas: la asociación debe hacerse posteriormente. | José Cucanchon |
+| Comentario → Vivienda | ManyToOne | Cada `Comentario` debe estar asociado a una `Vivienda` existente y activa. | José Cucanchon |
+| Comentario → Estudiante | ManyToOne | Cada `Comentario` debe tener un `Autor` (Estudiante) válido y activo. | José Cucanchon |
+| Comentario → Estudiante | ManyToOne | El `Autor` solo puede comentar una `vivienda` en la que haya tenido al menos una `Estancia` completada. | José Cucanchon |
+
+---
+
 ## Reglas de Negocio - Tomás Gutiérrez
 
 ### Entidades
