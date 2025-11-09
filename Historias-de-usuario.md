@@ -26,7 +26,7 @@
 - **Jose**: 4 historias (HU05, HU06, HU07, HU08)
 - **Jose Fer**: 4 historias (HU09, HU10, HU11, HU12)
 - **Santiago**: 3 historias (HU16, HU17, HU18)
-- **Spigfiber**: 4 historias (HU13, HU14, HU15)
+- **Spigfiber**: 3 historias (HU13, HU14, HU15)
 - **Tomas**: 4 historias (HU01, HU02, HU03, HU04)
 
 ## Distribución por integrante (Revisa):
