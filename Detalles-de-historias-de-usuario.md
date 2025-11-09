@@ -1,20 +1,16 @@
-### 1. Detalle de HU16: Gestionar preferencias de búsqueda
+## 1. Detalle de HU16: Gestionar preferencias de búsqueda
 
 | Elemento | Descripción |
 | :--- | :--- |
 | **Nombre de la historia de usuario** | HU16: Gestionar preferencias de búsqueda |
 | **Criterios de aceptación** | * El usuario puede **guardar y actualizar** sus preferencias (precio, zona, tipo) y estas persisten asociadas a su cuenta.<br>* Al volver a la pantalla de búsqueda, los campos de filtro deben **mostrar los valores guardados** previamente.<br>* Debe existir un botón para **"Limpiar" o "Restablecer"** que borre las preferencias guardadas del usuario. |
 
----
-
-### 2. Detalle de HU17: Ver viviendas recomendadas
+## 2. Detalle de HU17: Ver viviendas recomendadas
 
 | Elemento | Descripción |
 | :--- | :--- |
 | **Nombre de la historia de usuario** | HU17: Ver viviendas recomendadas |
 | **Criterios de aceptación** | * La sección "Recomendaciones" debe mostrar únicamente viviendas que **coincidan con las preferencias** guardadas (HU16).<br>* Si el usuario **no tiene preferencias** guardadas, la sección debe mostrar un mensaje invitándolo a configurarlas (o mostrar un listado general).<br>* El listado de recomendaciones **se actualiza automáticamente** si el usuario modifica sus preferencias. |
-
----
 
 ### 3. Detalle de HU18: Recibir notificaciones
 
