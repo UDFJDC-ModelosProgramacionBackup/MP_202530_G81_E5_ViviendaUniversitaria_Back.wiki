@@ -1,3 +1,28 @@
+## 1. Detalle de HU13: Ver historial de estancias
+
+| Elemento | Descripción |
+| :--- | :--- |
+| **Nombre de la historia de usuario** | HU13: Ver historial de estancias |
+| **Criterios de aceptación** | * El sistema debe mostrar una lista de todas las estancias pasadas del estudiante, incluyendo **nombre de la vivienda**, **fechas de inicio y fin**, y **estado** (finalizada, cancelada, etc.).<br>* El estudiante debe poder **filtrar o buscar estancias** por fechas o nombre de vivienda.<br>* La información mostrada debe corresponder **únicamente al estudiante autenticado**.<br>* Si el estudiante no tiene estancias previas, el sistema debe mostrar un **mensaje informativo**. |
+
+## 2. Detalle de HU14: Ver universidades cercanas
+
+| Elemento | Descripción |
+| :--- | :--- |
+| **Nombre de la historia de usuario** | HU14: Ver universidades cercanas |
+| **Criterios de aceptación** | * El sistema debe mostrar las **universidades ubicadas dentro de un radio determinado** (por ejemplo, 5 km) desde la vivienda seleccionada.<br>* Cada universidad listada debe incluir **nombre, dirección y distancia aproximada**.<br>* El **mapa o listado** debe actualizarse al seleccionar una vivienda diferente.<br>* Si no hay universidades cercanas dentro del rango, debe mostrarse un **mensaje indicando que no se encontraron resultados**. |
+
+## 3. Detalle de HU15: Contactar propietario
+
+| Elemento | Descripción |
+| :--- | :--- |
+| **Nombre de la historia de usuario** | HU15: Contactar propietario |
+| **Criterios de aceptación** | * El estudiante debe poder **enviar un mensaje al propietario** desde la página de detalle de la vivienda.<br>* El sistema debe **confirmar el envío** del mensaje al propietario.<br>* El propietario debe **recibir la notificación o mensaje** con la información de contacto del estudiante.<br>* En caso de error en el envío, debe mostrarse un **mensaje indicando el fallo**. |
+
+
+
+
+
 ## 1. Detalle de HU16: Gestionar preferencias de búsqueda
 
 | Elemento | Descripción |
