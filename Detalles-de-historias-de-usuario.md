@@ -110,3 +110,24 @@
 | :--- | :--- |
 | **Nombre de la historia de usuario** | HU04: Gestionar mis viviendas publicadas |
 | **Criterios de aceptación** | * El sistema debe mostrar un listado completo de todas las viviendas publicadas por el propietario, incluyendo: imagen principal, título, dirección, precio y estado (Activa/Inactiva).<br>* Cada vivienda debe tener botones de acción visibles para: Ver, Editar, Activar/Desactivar y Eliminar.<br>* Al hacer clic en "Editar", el sistema debe cargar un formulario prellenado con toda la información actual de la vivienda permitiendo modificarla.<br>* Al desactivar una vivienda, esta debe dejar de mostrarse en las búsquedas de estudiantes pero permanecer en el listado del propietario.<br>* Al eliminar una vivienda, debe mostrarse un mensaje de confirmación "¿Está seguro de eliminar esta vivienda? Esta acción no se puede deshacer".<br>* El sistema debe mostrar el número total de viviendas publicadas y cuántas están activas.<br>* Debe incluirse un buscador interno para filtrar las viviendas del propietario por título o dirección. |
+
+## 1. Detalle de HU05: Gestionar servicios de vivienda
+| Elemento | Descripción |
+| :--- | :--- |
+| **Nombre de la historia de usuario** | HU05: Gestionar servicios de vivienda |
+| **Resumen** | Como propietario quiero agregar/editar servicios incluidos en la vivienda para informar las comodidades disponibles |
+| **Criterios de aceptación** | * El propietario puede **seleccionar múltiples servicios** de una lista organizada por categorías (BASICO, CONECTIVIDAD, MOBILIARIO, SEGURIDAD, RECREACION, ADICIONAL).<br>* Los servicios ya asociados a la vivienda deben aparecer **pre-seleccionados** al entrar a la pantalla de edición.<br>* Al **guardar los cambios**, el sistema actualiza los servicios asociados y muestra un mensaje de confirmación "Servicios actualizados correctamente".<br>* El sistema debe **validar** que al menos un servicio básico (Agua, Luz o Gas) esté seleccionado antes de permitir guardar.<br>* Cada servicio debe mostrarse con su **icono y descripción** para facilitar la identificación. |
+
+## 2. Detalle de HU06: Ver detalle de vivienda
+| Elemento | Descripción |
+| :--- | :--- |
+| **Nombre de la historia de usuario** | HU06: Ver detalle de vivienda |
+| **Resumen** | Como estudiante quiero ver toda la información detallada de una vivienda para evaluar si me interesa |
+| **Criterios de aceptación** | * La página de detalle debe mostrar **toda la información básica**: dirección completa, ciudad, barrio, precio mensual, tipo de vivienda, número de habitaciones, baños, área en m² y descripción.<br>* Debe incluir una **galería de imágenes/videos** navegable con botones de anterior/siguiente y miniaturas.<br>* La sección de **servicios incluidos** muestra todos los servicios organizados por categorías con sus iconos.<br>* Debe mostrar el **promedio de calificación** (en estrellas), número total de reseñas y una lista de los comentarios más recientes con autor, fecha y contenido.<br>* Debe incluir información de **ubicación**: universidad más cercana y distancia aproximada.<br>* Si la vivienda **no está disponible**, debe mostrar un banner destacado y ocultar las opciones de contacto.<br>* El diseño debe ser **responsive** y adaptarse correctamente a móvil, tablet y desktop. |
+
+## 3. Detalle de HU07: Buscar viviendas por filtros
+| Elemento | Descripción |
+| :--- | :--- |
+| **Nombre de la historia de usuario** | HU07: Buscar viviendas por filtros |
+| **Resumen** | Como estudiante quiero filtrar viviendas por universidad cercana, precio, tamaño y servicios para encontrar opciones que se ajusten a mis necesidades |
+| **Criterios de aceptación** | * El usuario debe poder **filtrar simultáneamente** por: universidad cercana, rango de precio (mínimo-máximo), área en m² (mínimo-máximo), número de habitaciones, y servicios incluidos.<br>* Los resultados deben **actualizarse dinámicamente** al aplicar o modificar cualquier filtro, mostrando solo viviendas disponibles que cumplan todos los criterios.<br>* Si **no hay resultados** que coincidan con los filtros seleccionados, debe mostrarse un mensaje "No se encontraron viviendas que coincidan con tu búsqueda".<br>* Debe existir un botón **"Limpiar filtros"** que restablezca todos los campos a sus valores por defecto y muestre todas las viviendas disponibles.<br>* Los filtros de servicios deben mostrarse **organizados por categorías** y permitir selección múltiple mediante checkboxes.<br>* El contador de resultados debe mostrar **"X viviendas encontradas"** y actualizarse en tiempo real al modificar filtros. |
