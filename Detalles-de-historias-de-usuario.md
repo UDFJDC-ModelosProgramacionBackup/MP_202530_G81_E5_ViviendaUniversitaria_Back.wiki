@@ -1,3 +1,41 @@
+## 1. Detalle de HU9: Ver comentarios de vivienda
+| Elemento | Descripción |
+| :--- | :--- |
+| **Nombre de la historia de usuario** | HU9: Ver comentarios de vivienda |
+| **Criterios de aceptación** | * El sistema debe mostrar una lista de comentarios y calificaciones de usuarios asociados a la vivienda seleccionada.<br>* Cada comentario debe incluir el nombre del usuario, fecha y puntuación.<br>* Debe mostrarse un promedio general de calificación basado en todos los comentarios.<br>* Si la vivienda no tiene comentarios, el sistema debe mostrar el mensaje “Esta vivienda aún no tiene comentarios”. |
+
+
+
+
+## 2. Detalle de HU10: Ver sitios de interés cercanos
+| Elemento | Descripción |
+| :--- | :--- |
+| **Nombre de la historia de usuario** | HU10: Ver sitios de interés cercanos |
+| **Criterios de aceptación** | * El sistema debe mostrar un mapa o listado de sitios relevantes (supermercados, universidades, transporte, restaurantes, etc.) cerca de la vivienda seleccionada.<br>* Cada sitio debe incluir nombre, tipo, distancia y tiempo estimado de llegada a pie.<br>* Los sitios deben mostrarse con una imagen o ícono representativo.<br>* El usuario debe poder visualizar los sitios en un radio configurable (por ejemplo, 1 km).
+
+
+
+
+## 3. Detalle de HU11: Reservar vivienda
+| Elemento | Descripción |
+| :--- | :--- |
+| **Nombre de la historia de usuario** | HU11: Reservar vivienda |
+| **Criterios de aceptación** | * El usuario debe poder seleccionar las fechas de inicio y fin de la reserva.<br>* El sistema debe validar que las fechas estén disponibles antes de confirmar la reserva.<br>* Al confirmar, debe generarse una notificación o comprobante de reserva con los datos de la vivienda y el período.<br>* Si las fechas ya están ocupadas, debe mostrarse un mensaje indicando la indisponibilidad.
+
+
+
+
+## 4. Detalle de HU12: Ver ubicación en mapa
+| Elemento | Descripción |
+| :--- | :--- |
+| **Nombre de la historia de usuario** | HU12: Ver ubicación en mapa |
+| **Criterios de aceptación** | * El sistema debe mostrar un mapa interactivo con la ubicación exacta de la vivienda.<br>* El usuario debe poder hacer zoom y mover el mapa para explorar la zona.<br>* El marcador de la vivienda debe ser visible y claramente identificado.<br>*El mapa debe mostrar las calles y puntos de referencia cercanos para facilitar la orientación.
+
+
+
+
+
+
 ## 1. Detalle de HU13: Ver historial de estancias
 
 | Elemento | Descripción |
