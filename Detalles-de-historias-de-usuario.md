@@ -3,6 +3,8 @@
 | :--- | :--- |
 | **Nombre de la historia de usuario** | HU9: Ver comentarios de vivienda |
 | **Criterios de aceptación** | * El sistema debe mostrar una lista de comentarios y calificaciones de usuarios asociados a la vivienda seleccionada.<br>* Cada comentario debe incluir el nombre del usuario, fecha y puntuación.<br>* Debe mostrarse un promedio general de calificación basado en todos los comentarios.<br>* Si la vivienda no tiene comentarios, el sistema debe mostrar el mensaje “Esta vivienda aún no tiene comentarios”. |
+| Mockups |<img width="502" height="300" alt="image" src="https://github.com/user-attachments/assets/dc78552d-f086-4518-927c-8e837d9692a1" /> |
+
 
 
 
@@ -12,7 +14,7 @@
 | :--- | :--- |
 | **Nombre de la historia de usuario** | HU10: Ver sitios de interés cercanos |
 | **Criterios de aceptación** | * El sistema debe mostrar un mapa o listado de sitios relevantes (supermercados, universidades, transporte, restaurantes, etc.) cerca de la vivienda seleccionada.<br>* Cada sitio debe incluir nombre, tipo, distancia y tiempo estimado de llegada a pie.<br>* Los sitios deben mostrarse con una imagen o ícono representativo.<br>* El usuario debe poder visualizar los sitios en un radio configurable (por ejemplo, 1 km).
-
+| Mockups |<img width="500" height="300" alt="image" src="https://github.com/user-attachments/assets/657537cc-815c-412f-88a5-7c5f39b59128" /> |
 
 
 
@@ -21,7 +23,7 @@
 | :--- | :--- |
 | **Nombre de la historia de usuario** | HU11: Reservar vivienda |
 | **Criterios de aceptación** | * El usuario debe poder seleccionar las fechas de inicio y fin de la reserva.<br>* El sistema debe validar que las fechas estén disponibles antes de confirmar la reserva.<br>* Al confirmar, debe generarse una notificación o comprobante de reserva con los datos de la vivienda y el período.<br>* Si las fechas ya están ocupadas, debe mostrarse un mensaje indicando la indisponibilidad.
-
+| Mockups |<img width="325" height="236" alt="image" src="https://github.com/user-attachments/assets/a9a57174-232f-4f3d-bd37-b6294b95178f" />|
 
 
 
@@ -30,7 +32,7 @@
 | :--- | :--- |
 | **Nombre de la historia de usuario** | HU12: Ver ubicación en mapa |
 | **Criterios de aceptación** | * El sistema debe mostrar un mapa interactivo con la ubicación exacta de la vivienda.<br>* El usuario debe poder hacer zoom y mover el mapa para explorar la zona.<br>* El marcador de la vivienda debe ser visible y claramente identificado.<br>*El mapa debe mostrar las calles y puntos de referencia cercanos para facilitar la orientación.
-
+| Mockups |<img width="505" height="340" alt="image" src="https://github.com/user-attachments/assets/6a22d5bc-72ef-4214-a714-5841a72f1ac0" />|
 
 
 
